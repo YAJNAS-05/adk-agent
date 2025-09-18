@@ -1,0 +1,9 @@
+python-dotenv
+google-generativeai
+google-adk
+fastapi
+uvicorn
+google-genai
+aiohttp
+requests
+litellm
